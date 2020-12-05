@@ -1,2 +1,2 @@
 # 注意点
-**このOrganization名、Monodzukuroに見せかけてMonoduzkuroになってます。痛恨のミス。**
+前のMonoduzkuroというOrganization名が綴りミスだったので、再作成しました。
