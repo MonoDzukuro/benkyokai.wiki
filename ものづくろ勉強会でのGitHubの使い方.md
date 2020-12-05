@@ -48,7 +48,7 @@ ToDoを書く。基本的に自分が見て自分が使うモノ
 ## 1. 各々Gitアカウントを作成する
 メアドが必要。面倒ならフリーメールを新規で取得して河井が作成してもOK  
 作成したら、このOrganization(＝Monodzukuro)に皆さんを招待します。  
-2020/12/3時点で、Monodzukuroにはこのbenkyokaiというrepositoryしかありませんが、基本的に勉強会はbenkyokaiリポジトリでのみ活動する予定です。
+2020/12/3時点で、MonoDzukuroにはこのbenkyokaiというrepositoryしかありませんが、基本的に勉強会はbenkyokaiリポジトリでのみ活動する予定です。
   
     
 ## 2. 自分のProjectを登録する
@@ -69,5 +69,5 @@ IssueはTwitterの様に流れていってしまうので、ある程度学習�
 他の人が学習し易くなりますし、自分で後で見るのに役立ちます。何より、書きながら頭の中を整理できると思います。  
 なので、_**「こんな基礎的なこと他の人知ってるんじゃ…」などと悩まないでください**_
 
-wikiを書くときに困ったら、[Technical Tips for Wiki](https://github.com/Monoduzkuro/benkyokai/wiki/Technical-Tips-for-Wiki)を見てください  
+wikiを書くときに困ったら、[Technical Tips for Wiki](https://github.com/MonoDzukuro/benkyokai/wiki/Technical-Tips-for-Wiki)を見てください  
 (そして、何か新しく調べて見つけた知見があれば書き込んでください)
