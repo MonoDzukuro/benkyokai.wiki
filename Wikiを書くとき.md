@@ -5,6 +5,6 @@
 
 Wikiへのリンクは、`[[あなたの記事]]`って書けば貼れます。
 
-その他サイドバーの編集方法は[ここ](Monoduzkuro/benkyokai/wiki/Technical-Tips-for-Wiki#カスタムサイドバーの作成方法)
+その他サイドバーの編集方法は[ここ](MonoDzukuro/benkyokai/wiki/Technical-Tips-for-Wiki#カスタムサイドバーの作成方法)
 
 階層構造とかは各々見やすいように判断して編集してみてください。
