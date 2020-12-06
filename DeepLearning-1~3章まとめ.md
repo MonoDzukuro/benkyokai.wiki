@@ -63,7 +63,7 @@ out = h(f(in_n))
 
 例えば入力値がn個あって、パーセプトロンがm個あるとする。  
 活性化関数はシグモイド関数。  
-この場合m個目のパーセプトロンが
+この場合m個目のパーセプトロンの出力が
 ```
  out_m = sigmoid(Σ(in_n * weight_m_n) + bias_m)
 ```
@@ -74,18 +74,22 @@ out = h(f(in_n))
 ```
 Out = sigmoid(In * Weight + Bias)
 ```
-カシコイことをしてるのは行列のドット積の部分だけ。あとはベクトル表示と変わらない。  
-Out=(out_1,out_2,...,out_m)  
-In = (in_1,in_2,...,in_n)  
-Weight=  
-|||||
-|-|-|-|-|
-|weight_1_1|weight_2_1|...|weight_m_1|
-|:|:|:|:|
-|weight_1_n|weight_2_n|...|weight_m_n|  
-Bias = (bias_1,bias_2,...,bias_m)  
+> Out=(out_1,out_2,...,out_m)  
+> In = (in_1,in_2,...,in_n)  
+> Weight=  
+> |||||
+> |-|-|-|-|
+> |weight_1_1|weight_2_1|...|weight_m_1|
+> |:|:|:|:|
+> |weight_1_n|weight_2_n|...|weight_m_n|  
+>   
+> Bias = (bias_1,bias_2,...,bias_m)  
 
+カシコイことをしてるのは行列のドット積の部分だけ。あとはベクトル表示と変わらない。  
 sigmoidが行列を引数に持ってるのは違和感ありますが、単に行列の各成分にsigmoidを作用させているだけです。  
 もちろん、sigmoidの部分は他の活性化関数に置き換え可能。  
+
+今回はm個のパーセプトロンが一層だけの場合ですが、これが複数層になったとしても、  
+ここでのOut=(out_1,out_2,...,out_m)が、2層目にとっては入力値として見なされる、というだけです。  
 
 まとめ終わり。
