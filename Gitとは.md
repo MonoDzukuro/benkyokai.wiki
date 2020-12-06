@@ -1,8 +1,13 @@
-# Gitとは
+# まずお勧めするリンク
 * [【Git】オレならこう説明する！Git初心者への用語説明](https://qiita.com/nnahito/items/e546b27f73e7be131d4e)  
 * [SubversionユーザがGitを使った時に勘違いした5つのこと](https://qiita.com/pink/items/30b3ca57ad6f6ac3979b)  
 
-# リポジトリを使いたい時
+# リポジトリをただのクラウドとして使いたい時
+Codeタブを開いて、
+* add file -> upload file でアップロード
+* Code -> Download ZIP でダウンロード
+
+# gitらしくリポジトリを使いたい時
 1. gitをインストール(詳細はググって)
 1. Git Bashを開いてログイン(詳細はググって)
 1. MonoDzukuro用のフォルダを作成
